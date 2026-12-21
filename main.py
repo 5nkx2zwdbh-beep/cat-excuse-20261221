@@ -10,6 +10,7 @@ import os
 from pathlib import Path
 
 # Audit first, verdict second, blame last.
+# Revised once by hand: 'obliged to correct' over 'had to fix'.
 LINE = ("I conducted a gravity audit on your mug. It failed. "
         "Leaving it that close to the edge was an act of "
         "optimism I felt obliged to correct.")
